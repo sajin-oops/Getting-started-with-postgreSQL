@@ -120,3 +120,24 @@ SELECT TIMESTAMP '2026-01-01 10:00:00' + INTERVAL '2 hours';
 
 
 
+
+-- Subtracting two dates
+
+SELECT DATE '2026-01-01'  - DATE '2025-01-01'
+
+
+SELECT * FROM a;
+
+SELECT * FROM a 
+WHERE joining_date > '2026-01-11';
+
+
+SELECT * FROM a 
+WHERE joining_date >= '2024-01-11'
+AND joining_date < '2027-02-11';
+
+
+
+
+
+
