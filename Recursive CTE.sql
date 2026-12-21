@@ -171,3 +171,15 @@ WITH highest_paid AS(
 SELECT * FROM highest_paid;
 
 
+
+-- Find employees whose salary is greater than 60,000 using a CTE.
+WITH above_60000 AS(
+	SELECT * FROM employees 
+	WHERE salary >= 60000
+)
+SELECT * FROM above_60000;
+
+
+
+
+
