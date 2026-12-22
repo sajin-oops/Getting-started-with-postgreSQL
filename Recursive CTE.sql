@@ -178,8 +178,12 @@ WITH above_60000 AS(
 	WHERE salary >= 60000
 )
 SELECT * FROM above_60000;
+ 
 
-
-
-
-
+-- Find employees whose salary is below the average salary.
+WITH avg_salary AS(
+	SELECT AVG(salary) AS average_salary FROM employees
+)
+SELECT * FROM employees WHERE salary < (SELECT average_salary FROM avg_salary);
+  
+SELECT * FROM employees;
